@@ -1,0 +1,15 @@
+# dependencies
+node_modules/
+
+# backend runtime data — never commit the database or secrets
+backend/quickleads.db
+backend/quickleads.db-*
+backend/.env
+
+# frontend
+frontend/dist/
+frontend/.env
+
+# OS / editor
+.DS_Store
+*.log
